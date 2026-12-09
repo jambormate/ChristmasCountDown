@@ -160,6 +160,13 @@ fun ChristmasTheme () {
                     modifier = Modifier.weight(1f)
                 )
             }
+            if(remaining == 0L){
+                Text(
+                    text = "Boldog Karácsonyt!",
+                    color = Color.White,
+                    fontSize = 18.sp
+                )
+            }
         }
     }
 }
